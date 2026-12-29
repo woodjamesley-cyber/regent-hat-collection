@@ -1,0 +1,34 @@
+{
+  "name": "CaptainsPeakedCap",
+  "display_name": "Captain's Peaked Cap",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/navy-captain-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19484,
+  "source_shells": 1,
+  "triangles": 3958,
+  "vertices": 2929,
+  "bounds_min": [
+    -1.3146,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    1.3146,
+    1.1489,
+    1.475
+  ],
+  "size_studs": [
+    2.6293,
+    1.6489,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "CaptainsPeakedCap.glb",
+  "glb_bytes": 801472,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 21.4,
+  "passed": true
+}

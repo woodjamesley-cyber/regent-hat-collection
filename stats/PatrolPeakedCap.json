@@ -1,0 +1,34 @@
+{
+  "name": "PatrolPeakedCap",
+  "display_name": "Patrol Peaked Cap",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/police-peaked-cap",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19810,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 2965,
+  "bounds_min": [
+    -1.4352,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    1.4352,
+    1.1073,
+    1.475
+  ],
+  "size_studs": [
+    2.8704,
+    1.6073,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "PatrolPeakedCap.glb",
+  "glb_bytes": 758908,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 25.2,
+  "passed": true
+}

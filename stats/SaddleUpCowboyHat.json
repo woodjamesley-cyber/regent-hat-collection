@@ -1,0 +1,35 @@
+{
+  "name": "SaddleUpCowboyHat",
+  "display_name": "Saddle Up Cowboy Hat",
+  "group": "extras",
+  "source_site": "Grab3D (grab3d.com)",
+  "source_url": "https://grab3d.com/models/props/cowboy-hat/",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 7744,
+  "source_shells": 19,
+  "triangles": 3770,
+  "vertices": 3101,
+  "bounds_min": [
+    -1.3763,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    1.3763,
+    0.5813,
+    1.475
+  ],
+  "size_studs": [
+    2.7525,
+    1.0813,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "SaddleUpCowboyHat.glb",
+  "glb_bytes": 341192,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 158,
+  "limits_ok": true,
+  "build_seconds": 27.0,
+  "passed": true
+}

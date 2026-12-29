@@ -1,0 +1,34 @@
+{
+  "name": "FiestaStrawSombrero",
+  "display_name": "Fiesta Straw Sombrero",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/straw-sombrero",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19512,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 2553,
+  "bounds_min": [
+    -1.475,
+    -0.5,
+    -1.4749
+  ],
+  "bounds_max": [
+    1.475,
+    0.7793,
+    1.4749
+  ],
+  "size_studs": [
+    2.95,
+    1.2793,
+    2.9498
+  ],
+  "texture_px": 1024,
+  "glb": "FiestaStrawSombrero.glb",
+  "glb_bytes": 1045540,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 30.4,
+  "passed": true
+}

@@ -1,0 +1,34 @@
+{
+  "name": "KabutoSamuraiHelmet",
+  "display_name": "Kabuto Samurai Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/samurai-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19866,
+  "source_shells": 3,
+  "triangles": 3958,
+  "vertices": 3297,
+  "bounds_min": [
+    -0.9958,
+    -0.5,
+    -0.8827
+  ],
+  "bounds_max": [
+    0.9958,
+    1.98,
+    0.8827
+  ],
+  "size_studs": [
+    1.9917,
+    2.48,
+    1.7655
+  ],
+  "texture_px": 1024,
+  "glb": "KabutoSamuraiHelmet.glb",
+  "glb_bytes": 1028136,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 31.2,
+  "passed": true
+}

@@ -1,0 +1,34 @@
+{
+  "name": "LacrosseHelmet",
+  "display_name": "Lacrosse Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/lacrosse-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19876,
+  "source_shells": 1,
+  "triangles": 3958,
+  "vertices": 3478,
+  "bounds_min": [
+    -0.9371,
+    -0.5,
+    -1.1733
+  ],
+  "bounds_max": [
+    0.9371,
+    1.98,
+    1.1733
+  ],
+  "size_studs": [
+    1.8741,
+    2.48,
+    2.3465
+  ],
+  "texture_px": 1024,
+  "glb": "LacrosseHelmet.glb",
+  "glb_bytes": 787716,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 25.4,
+  "passed": true
+}

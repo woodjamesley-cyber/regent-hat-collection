@@ -1,0 +1,34 @@
+{
+  "name": "CoastalBucketHat",
+  "display_name": "Coastal Bucket Hat",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/blue-bucket-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 18526,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 2616,
+  "bounds_min": [
+    -1.475,
+    -0.5,
+    -1.4728
+  ],
+  "bounds_max": [
+    1.475,
+    1.2202,
+    1.4728
+  ],
+  "size_studs": [
+    2.95,
+    1.7202,
+    2.9456
+  ],
+  "texture_px": 1024,
+  "glb": "CoastalBucketHat.glb",
+  "glb_bytes": 953280,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 28.4,
+  "passed": true
+}

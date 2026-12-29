@@ -1,0 +1,35 @@
+{
+  "name": "ScholarGraduationCap",
+  "display_name": "Scholar Graduation Cap",
+  "group": "extras",
+  "source_site": "Grab3D (grab3d.com)",
+  "source_url": "https://grab3d.com/models/props/graduation-cap/",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 8724,
+  "source_shells": 104,
+  "triangles": 3510,
+  "vertices": 3678,
+  "bounds_min": [
+    -1.3285,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    1.3285,
+    0.5556,
+    1.475
+  ],
+  "size_studs": [
+    2.657,
+    1.0556,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "ScholarGraduationCap.glb",
+  "glb_bytes": 343228,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 306,
+  "limits_ok": true,
+  "build_seconds": 47.9,
+  "passed": true
+}

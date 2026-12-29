@@ -1,0 +1,34 @@
+{
+  "name": "RescuerFireHelmet",
+  "display_name": "Rescuer Fire Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/firefighter-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19730,
+  "source_shells": 2,
+  "triangles": 3960,
+  "vertices": 2997,
+  "bounds_min": [
+    -0.9378,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    0.9378,
+    1.6333,
+    1.475
+  ],
+  "size_studs": [
+    1.8757,
+    2.1333,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "RescuerFireHelmet.glb",
+  "glb_bytes": 637344,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 21.9,
+  "passed": true
+}

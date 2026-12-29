@@ -1,0 +1,34 @@
+{
+  "name": "WovenPanamaHat",
+  "display_name": "Woven Panama Hat",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/woven-panama-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19994,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 2697,
+  "bounds_min": [
+    -1.475,
+    -0.5,
+    -1.4741
+  ],
+  "bounds_max": [
+    1.475,
+    0.6552,
+    1.4741
+  ],
+  "size_studs": [
+    2.95,
+    1.1552,
+    2.9481
+  ],
+  "texture_px": 1024,
+  "glb": "WovenPanamaHat.glb",
+  "glb_bytes": 961648,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 20.4,
+  "passed": true
+}

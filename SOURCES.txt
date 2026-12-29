@@ -1,0 +1,128 @@
+REGENT HAT COLLECTION - SOURCES AND LICENSE
+============================================
+
+Every source model is released under CC0 1.0 Universal (public domain).
+CC0 allows commercial use, modification and resale. Attribution is not required.
+Each model was reduced to one Roblox Hat UGC-ready mesh (<= 4,000 triangles, 1024 px baked texture).
+
+Sources:
+ 1. Abyss Brass Diving Helmet (AbyssBrassDivingHelmet.glb)
+    Grab3D (grab3d.com) - https://grab3d.com/models/props/diving-helmet-brass/ - CC0 1.0 Universal
+ 2. Ace Pilot Helmet (AcePilotHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/fighter-pilot-helmet - CC0 1.0 Universal
+ 3. Aero Bike Helmet (AeroBikeHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/bicycle-helmet - CC0 1.0 Universal
+ 4. Alpine Ski Helmet (AlpineSkiHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/orange-ski-helmet - CC0 1.0 Universal
+ 5. Arcane Wizard Hat (ArcaneWizardHat.glb)
+    Grab3D (grab3d.com) - https://grab3d.com/models/props/wizard-hat/ - CC0 1.0 Universal
+ 6. Astro Voyager Helmet (AstroVoyagerHelmet.glb)
+    Grab3D (grab3d.com) - https://grab3d.com/models/sci-fi/astronaut-helmet/ - CC0 1.0 Universal
+ 7. Batter Guard Helmet (BatterGuardHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/baseball-batting-helmet - CC0 1.0 Universal
+ 8. Blank Trucker Cap (BlankTruckerCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/blank-trucker-cap - CC0 1.0 Universal
+ 9. Blitz Cartoon Helmet (BlitzCartoonHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/cartoon-football-helmet - CC0 1.0 Universal
+10. Captain's Peaked Cap (CaptainsPeakedCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/navy-captain-hat - CC0 1.0 Universal
+11. Classic Navy Cap (ClassicNavyCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/baseball-cap - CC0 1.0 Universal
+12. Classic Santa Hat (ClassicSantaHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/santa-hat - CC0 1.0 Universal
+13. Coastal Bucket Hat (CoastalBucketHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/blue-bucket-hat - CC0 1.0 Universal
+14. Cozy Winter Beanie (CozyWinterBeanie.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/knitted-winter-beanie - CC0 1.0 Universal
+15. Deep Sea Brass Helmet (DeepSeaBrassHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/brass-diving-helmet - CC0 1.0 Universal
+16. Dirt Track Motocross Helmet (DirtTrackMotocrossHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/white-motocross-helmet - CC0 1.0 Universal
+17. Equestrian Helmet (EquestrianHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/horse-riding-helmet - CC0 1.0 Universal
+18. Fiesta Straw Sombrero (FiestaStrawSombrero.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/straw-sombrero - CC0 1.0 Universal
+19. Goalie Cage Mask (GoalieCageMask.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/hockey-goalie-mask - CC0 1.0 Universal
+20. Golden Party Crown (GoldenPartyCrown.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/golden-party-crown - CC0 1.0 Universal
+21. Gray Felt Fedora (GrayFeltFedora.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/gray-felt-fedora-hat - CC0 1.0 Universal
+22. Gridiron Star Helmet (GridironStarHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/american-football-helmet - CC0 1.0 Universal
+23. Ice Hockey Helmet (IceHockeyHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/ice-hockey-helmet - CC0 1.0 Universal
+24. Imperial Jeweled Crown (ImperialJeweledCrown.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/jeweled-gold-crown - CC0 1.0 Universal
+25. Kabuto Samurai Helmet (KabutoSamuraiHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/samurai-helmet - CC0 1.0 Universal
+26. Kitty Ear Headband (KittyEarHeadband.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/cat-ear-headband - CC0 1.0 Universal
+27. Knit Wool Beanie (KnitWoolBeanie.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/knit-wool-beanie - CC0 1.0 Universal
+28. Lacrosse Helmet (LacrosseHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/lacrosse-helmet - CC0 1.0 Universal
+29. London Bowler Hat (LondonBowlerHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/black-bowler-hat - CC0 1.0 Universal
+30. Master Chef Hat (MasterChefHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/white-chef-hat - CC0 1.0 Universal
+31. Midnight Snap Cap (MidnightSnapCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/black-baseball-cap - CC0 1.0 Universal
+32. Midnight Witch Hat (MidnightWitchHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/pointed-witch-hat - CC0 1.0 Universal
+33. Night Rider Helmet (NightRiderHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/black-motorcycle-helmet - CC0 1.0 Universal
+34. Nordic Winter Hat (NordicWinterHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/winter-hat - CC0 1.0 Universal
+35. Obsidian Silk Top Hat (ObsidianSilkTopHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/black-silk-top-hat - CC0 1.0 Universal
+36. Orbital Space Helmet (OrbitalSpaceHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/sci-fi-space-helmet - CC0 1.0 Universal
+37. Parisian Wool Beret (ParisianWoolBeret.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/wool-beret - CC0 1.0 Universal
+38. Patrol Peaked Cap (PatrolPeakedCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/police-peaked-cap - CC0 1.0 Universal
+39. Pilgrim Hat (PilgrimHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/pilgrim-hat - CC0 1.0 Universal
+40. Pom Pom Beanie (PomPomBeanie.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/pom-pom-beanie - CC0 1.0 Universal
+41. Red Classic Cap (RedClassicCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/red-baseball-cap - CC0 1.0 Universal
+42. Reindeer Antler Headband (ReindeerAntlerHeadband.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/reindeer-antlers-headband - CC0 1.0 Universal
+43. Rescuer Fire Helmet (RescuerFireHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/firefighter-helmet - CC0 1.0 Universal
+44. Royal Princess Tiara (RoyalPrincessTiara.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/princess-tiara - CC0 1.0 Universal
+45. Saddle Up Cowboy Hat (SaddleUpCowboyHat.glb)
+    Grab3D (grab3d.com) - https://grab3d.com/models/props/cowboy-hat/ - CC0 1.0 Universal
+46. Scholar Graduation Cap (ScholarGraduationCap.glb)
+    Grab3D (grab3d.com) - https://grab3d.com/models/props/graduation-cap/ - CC0 1.0 Universal
+47. Shadow Buccaneer Hat (ShadowBuccaneerHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/black-pirate-tricorn-hat - CC0 1.0 Universal
+48. Slope Ski Helmet (SlopeSkiHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/ski-helmet - CC0 1.0 Universal
+49. Snowfall Pom Hat (SnowfallPomHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/pom-pom-winter-hat - CC0 1.0 Universal
+50. Spartan Bronze Helmet (SpartanBronzeHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/bronze-crested-greek-helmet - CC0 1.0 Universal
+51. Street Skate Helmet (StreetSkateHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/skate-helmet - CC0 1.0 Universal
+52. Street Snapback Cap (StreetSnapbackCap.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/flat-brim-snapback-cap - CC0 1.0 Universal
+53. Sun King Crown (SunKingCrown.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/golden-royal-crown - CC0 1.0 Universal
+54. Sunshine Straw Hat (SunshineStrawHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/straw-sun-hat - CC0 1.0 Universal
+55. Tactical Combat Helmet (TacticalCombatHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/military-combat-helmet - CC0 1.0 Universal
+56. Toon Witch Hat (ToonWitchHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/cartoon-witch-hat - CC0 1.0 Universal
+57. Viking Horned Helmet (VikingHornedHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/viking-horned-helmet - CC0 1.0 Universal
+58. Vintage Fire Chief Hat (VintageFireChiefHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/vintage-firefighter-top-hat - CC0 1.0 Universal
+59. Wicket Keeper Helmet (WicketKeeperHelmet.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/cricket-helmet - CC0 1.0 Universal
+60. Woven Panama Hat (WovenPanamaHat.glb)
+    Mint (mint.gg) - https://mint.gg/free-3d-models/woven-panama-hat - CC0 1.0 Universal

@@ -1,0 +1,34 @@
+{
+  "name": "KittyEarHeadband",
+  "display_name": "Kitty Ear Headband",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/cat-ear-headband",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19206,
+  "source_shells": 1,
+  "triangles": 3954,
+  "vertices": 2671,
+  "bounds_min": [
+    -1.0612,
+    -0.5,
+    -0.2285
+  ],
+  "bounds_max": [
+    1.0612,
+    1.98,
+    0.2285
+  ],
+  "size_studs": [
+    2.1224,
+    2.48,
+    0.457
+  ],
+  "texture_px": 1024,
+  "glb": "KittyEarHeadband.glb",
+  "glb_bytes": 583280,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 23.1,
+  "passed": true
+}

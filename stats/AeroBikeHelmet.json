@@ -1,0 +1,34 @@
+{
+  "name": "AeroBikeHelmet",
+  "display_name": "Aero Bike Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/bicycle-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 18844,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 3446,
+  "bounds_min": [
+    -1.0293,
+    -0.5,
+    -1.3129
+  ],
+  "bounds_max": [
+    1.0293,
+    1.98,
+    1.3129
+  ],
+  "size_studs": [
+    2.0585,
+    2.48,
+    2.6257
+  ],
+  "texture_px": 1024,
+  "glb": "AeroBikeHelmet.glb",
+  "glb_bytes": 782156,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 24.3,
+  "passed": true
+}

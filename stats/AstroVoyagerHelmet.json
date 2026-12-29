@@ -1,0 +1,35 @@
+{
+  "name": "AstroVoyagerHelmet",
+  "display_name": "Astro Voyager Helmet",
+  "group": "extras",
+  "source_site": "Grab3D (grab3d.com)",
+  "source_url": "https://grab3d.com/models/sci-fi/astronaut-helmet/",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 11938,
+  "source_shells": 52,
+  "triangles": 3958,
+  "vertices": 4364,
+  "bounds_min": [
+    -1.475,
+    -0.5,
+    -1.2326
+  ],
+  "bounds_max": [
+    1.475,
+    1.8611,
+    1.2326
+  ],
+  "size_studs": [
+    2.95,
+    2.3611,
+    2.4653
+  ],
+  "texture_px": 1024,
+  "glb": "AstroVoyagerHelmet.glb",
+  "glb_bytes": 667412,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 188,
+  "limits_ok": true,
+  "build_seconds": 24.9,
+  "passed": true
+}

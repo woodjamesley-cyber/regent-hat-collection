@@ -1,0 +1,34 @@
+{
+  "name": "EquestrianHelmet",
+  "display_name": "Equestrian Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/horse-riding-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19692,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 3167,
+  "bounds_min": [
+    -0.9213,
+    -0.5,
+    -1.3139
+  ],
+  "bounds_max": [
+    0.9213,
+    1.98,
+    1.3139
+  ],
+  "size_studs": [
+    1.8426,
+    2.48,
+    2.6278
+  ],
+  "texture_px": 1024,
+  "glb": "EquestrianHelmet.glb",
+  "glb_bytes": 526284,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 26.6,
+  "passed": true
+}

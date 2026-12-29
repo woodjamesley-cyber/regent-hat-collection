@@ -1,0 +1,34 @@
+{
+  "name": "SnowfallPomHat",
+  "display_name": "Snowfall Pom Hat",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/pom-pom-winter-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19226,
+  "source_shells": 1,
+  "triangles": 3958,
+  "vertices": 2609,
+  "bounds_min": [
+    -0.9645,
+    -0.5,
+    -0.9603
+  ],
+  "bounds_max": [
+    0.9645,
+    1.98,
+    0.9603
+  ],
+  "size_studs": [
+    1.9291,
+    2.48,
+    1.9206
+  ],
+  "texture_px": 1024,
+  "glb": "SnowfallPomHat.glb",
+  "glb_bytes": 1160084,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 22.3,
+  "passed": true
+}

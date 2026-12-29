@@ -1,0 +1,34 @@
+{
+  "name": "NordicWinterHat",
+  "display_name": "Nordic Winter Hat",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/winter-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19480,
+  "source_shells": 1,
+  "triangles": 3954,
+  "vertices": 2889,
+  "bounds_min": [
+    -0.9883,
+    -0.5,
+    -0.9862
+  ],
+  "bounds_max": [
+    0.9883,
+    1.98,
+    0.9862
+  ],
+  "size_studs": [
+    1.9765,
+    2.48,
+    1.9724
+  ],
+  "texture_px": 1024,
+  "glb": "NordicWinterHat.glb",
+  "glb_bytes": 1611296,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 26.2,
+  "passed": true
+}

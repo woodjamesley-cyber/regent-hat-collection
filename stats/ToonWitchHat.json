@@ -1,0 +1,34 @@
+{
+  "name": "ToonWitchHat",
+  "display_name": "Toon Witch Hat",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/cartoon-witch-hat",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19468,
+  "source_shells": 1,
+  "triangles": 3958,
+  "vertices": 2665,
+  "bounds_min": [
+    -1.475,
+    -0.5,
+    -1.4526
+  ],
+  "bounds_max": [
+    1.475,
+    1.2758,
+    1.4526
+  ],
+  "size_studs": [
+    2.95,
+    1.7758,
+    2.9051
+  ],
+  "texture_px": 1024,
+  "glb": "ToonWitchHat.glb",
+  "glb_bytes": 587704,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 24.8,
+  "passed": true
+}

@@ -1,0 +1,35 @@
+{
+  "name": "AbyssBrassDivingHelmet",
+  "display_name": "Abyss Brass Diving Helmet",
+  "group": "extras",
+  "source_site": "Grab3D (grab3d.com)",
+  "source_url": "https://grab3d.com/models/props/diving-helmet-brass/",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 20030,
+  "source_shells": 105,
+  "triangles": 3958,
+  "vertices": 4706,
+  "bounds_min": [
+    -1.1425,
+    -0.5,
+    -1.106
+  ],
+  "bounds_max": [
+    1.1425,
+    1.98,
+    1.106
+  ],
+  "size_studs": [
+    2.2849,
+    2.48,
+    2.2121
+  ],
+  "texture_px": 1024,
+  "glb": "AbyssBrassDivingHelmet.glb",
+  "glb_bytes": 352828,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 28,
+  "limits_ok": true,
+  "build_seconds": 32.6,
+  "passed": true
+}

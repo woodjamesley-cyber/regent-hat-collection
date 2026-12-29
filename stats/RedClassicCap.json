@@ -1,0 +1,34 @@
+{
+  "name": "RedClassicCap",
+  "display_name": "Red Classic Cap",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/red-baseball-cap",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19718,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 2787,
+  "bounds_min": [
+    -1.0639,
+    -0.5,
+    -1.475
+  ],
+  "bounds_max": [
+    1.0639,
+    1.3043,
+    1.475
+  ],
+  "size_studs": [
+    2.1278,
+    1.8043,
+    2.95
+  ],
+  "texture_px": 1024,
+  "glb": "RedClassicCap.glb",
+  "glb_bytes": 600464,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 27.2,
+  "passed": true
+}

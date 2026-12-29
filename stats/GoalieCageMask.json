@@ -1,0 +1,34 @@
+{
+  "name": "GoalieCageMask",
+  "display_name": "Goalie Cage Mask",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/hockey-goalie-mask",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19364,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 3853,
+  "bounds_min": [
+    -0.7799,
+    -0.5,
+    -1.0101
+  ],
+  "bounds_max": [
+    0.7799,
+    1.98,
+    1.0101
+  ],
+  "size_studs": [
+    1.5598,
+    2.48,
+    2.0203
+  ],
+  "texture_px": 1024,
+  "glb": "GoalieCageMask.glb",
+  "glb_bytes": 745200,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 23.2,
+  "passed": true
+}

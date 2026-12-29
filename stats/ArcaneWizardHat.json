@@ -1,0 +1,35 @@
+{
+  "name": "ArcaneWizardHat",
+  "display_name": "Arcane Wizard Hat",
+  "group": "extras",
+  "source_site": "Grab3D (grab3d.com)",
+  "source_url": "https://grab3d.com/models/props/wizard-hat/",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 17352,
+  "source_shells": 17,
+  "triangles": 3931,
+  "vertices": 2818,
+  "bounds_min": [
+    -1.4166,
+    -0.5,
+    -1.4119
+  ],
+  "bounds_max": [
+    1.4166,
+    1.98,
+    1.4119
+  ],
+  "size_studs": [
+    2.8332,
+    2.48,
+    2.8239
+  ],
+  "texture_px": 1024,
+  "glb": "ArcaneWizardHat.glb",
+  "glb_bytes": 333252,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 51,
+  "limits_ok": true,
+  "build_seconds": 31.9,
+  "passed": true
+}

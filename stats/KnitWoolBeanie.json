@@ -1,0 +1,34 @@
+{
+  "name": "KnitWoolBeanie",
+  "display_name": "Knit Wool Beanie",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/knit-wool-beanie",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19792,
+  "source_shells": 1,
+  "triangles": 3960,
+  "vertices": 3163,
+  "bounds_min": [
+    -0.999,
+    -0.5,
+    -1.0016
+  ],
+  "bounds_max": [
+    0.999,
+    1.98,
+    1.0016
+  ],
+  "size_studs": [
+    1.998,
+    2.48,
+    2.0032
+  ],
+  "texture_px": 1024,
+  "glb": "KnitWoolBeanie.glb",
+  "glb_bytes": 1485464,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 26.0,
+  "passed": true
+}

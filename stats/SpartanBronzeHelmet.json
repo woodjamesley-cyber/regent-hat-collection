@@ -1,0 +1,34 @@
+{
+  "name": "SpartanBronzeHelmet",
+  "display_name": "Spartan Bronze Helmet",
+  "source_site": "Mint (mint.gg)",
+  "source_url": "https://mint.gg/free-3d-models/bronze-crested-greek-helmet",
+  "license": "CC0 1.0 Universal",
+  "source_triangles": 19876,
+  "source_shells": 1,
+  "triangles": 3958,
+  "vertices": 2809,
+  "bounds_min": [
+    -0.5224,
+    -0.5,
+    -1.1475
+  ],
+  "bounds_max": [
+    0.5224,
+    1.98,
+    1.1475
+  ],
+  "size_studs": [
+    1.0447,
+    2.48,
+    2.2949
+  ],
+  "texture_px": 1024,
+  "glb": "SpartanBronzeHelmet.glb",
+  "glb_bytes": 673504,
+  "degenerate_tris": 0,
+  "open_edges_after_weld": 0,
+  "limits_ok": true,
+  "build_seconds": 24.2,
+  "passed": true
+}
