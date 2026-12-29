@@ -1,12 +1,10 @@
 name: Deploy Regent Hat Collection
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -21,48 +19,24 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Download site archive
-        env:
-          CHUNK_LIST_URL: https://envs.sh/acgn1Yms.txt
+      - name: Check out published site files
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - name: Stage site files
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/parts" _site
-          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors -o "$RUNNER_TEMP/chunks.txt" "$CHUNK_LIST_URL"
-          i=0
-          while IFS= read -r url; do
-            [ -z "$url" ] && continue
-            i=$((i+1))
-            n=$(printf "%03d" "$i")
-            curl -fsSL --retry 6 --retry-delay 2 --retry-all-errors --max-time 120 -o "$RUNNER_TEMP/parts/part.$n" "$url"
-            sleep 0.1
-          done < "$RUNNER_TEMP/chunks.txt"
-          [ "$i" -eq 81 ] || { echo "expected 81 chunks, got $i"; exit 1; }
-          cat "$RUNNER_TEMP/parts"/part.* > "$RUNNER_TEMP/site.zip"
-          echo "340f38cb9423b721d7e72d176c5cde2ba7880cacd8373abe1d36e52d98ff3a43  $RUNNER_TEMP/site.zip" | sha256sum -c -
-          unzip -q "$RUNNER_TEMP/site.zip" -d _site
-          test -f _site/index.html
-          test -f _site/models/ArcaneWizardHat.html
-          du -sh _site
-      - name: Save site files to gh-pages branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/pages_repo"
-          cp -a _site/. "$RUNNER_TEMP/pages_repo/"
-          cd "$RUNNER_TEMP/pages_repo"
-          git init -q -b gh-pages
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -q -m "Publish Regent Hat Collection site files"
-          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          mkdir -p "$RUNNER_TEMP/site"
+          tar --exclude=.git --exclude=.github -cf - . | tar -xf - -C "$RUNNER_TEMP/site"
+          test -f "$RUNNER_TEMP/site/index.html"
+          test -f "$RUNNER_TEMP/site/models/ArcaneWizardHat.html"
+          du -sh "$RUNNER_TEMP/site"
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: ${{ runner.temp }}/site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
